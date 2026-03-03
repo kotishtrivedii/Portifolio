@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kotish Trivedi | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo" >  </div>
+    <ul class="nav-links">
+        <li><a href="#about"> About  </a></li>
+        <li><a href="#skills"> Skills  </a></li>
+        <li><a href="#projects"> Projects  </a></li>
+        <li><a href="#contact"> Contact  </a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hello, I'm <span>Kotish Trivedi</span></h1>
+        <p>B.Tech CSE (Data Science) Student | Full Stack Developer | DSA Enthusiast</p>
+    </div>
+    <div class="hero-img">
+        <img src="20240215_204219-EDIT.jpg" alt="Kotish Profile">
+    </div>
+</section>
+
+<!-- ABOUT -->
+        <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+        I am a 3rd Year B.Tech Data Science student based in Lucknow, Uttar Pradesh.
+        Passionate about Data Analytics, Machine Learning, and Software Development.
+        I enjoy transforming raw data into meaningful insights and building systems
+        that solve real-world problems.
+    </p>
+</section>
+
+<section id="education" class="section">
+    <h2>Education</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Bachelor of Technology – Data Science</h3>
+            <div class="card-content" style="display:block;">
+                <p>3rd Year Student</p>
+                <p>Lucknow, Uttar Pradesh</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Senior Secondary (Class XII – CISCE)</h3>
+            <div class="card-content" style="display:block;">
+                <p>Percentage: 76.25%</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Secondary (Class X – CISCE)</h3>
+            <div class="card-content" style="display:block;">
+                <p>Percentage: 86.33%</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+    
+<!-- SKILLS -->
+<section id="skills" class="section">
+    <h2>Skills</h2>
+
+    <div class="card-container">
+
+        <div class="card" onclick="toggleCard(this)">
+            <h3>Data Structures & Algorithms</h3>
+            <div class="card-content">
+                <p>Mastery: 85%</p>
+                <p>Strong in arrays, recursion, sorting, stack, queue.</p>
+            </div>
+        </div>
+
+        <div class="card" onclick="toggleCard(this)">
+            <h3>Python</h3>
+            <div class="card-content">
+                <p>Mastery: 80%</p>
+                <p>OOP, Pandas, NumPy, scripting.</p>
+            </div>
+        </div>
+
+        <div class="card" onclick="toggleCard(this)">
+            <h3>Java</h3>
+            <div class="card-content">
+                <p>Mastery: 75%</p>
+                <p>OOP, Collections, Spring basics.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="card-container">
+
+        <!-- Netflix Project -->
+        <div class="card" onclick="toggleCard(this)">
+            <h3>Netflix Data Analysis & Tableau Dashboard</h3>
+            <div class="card-content">
+                <p>• Cleaned and analyzed Netflix Movies & Shows dataset.</p>
+                <p>• Identified genre distribution, ratings trends, and release patterns.</p>
+                <p>• Built interactive Tableau dashboard for storytelling & insights.</p>
+                <p><strong>Tech:</strong> Python, Pandas, NumPy, Tableau</p>
+            </div>
+        </div>
+
+        <!-- Sales Data Analysis -->
+        <div class="card" onclick="toggleCard(this)">
+            <h3>Sales Data Analysis</h3>
+            <div class="card-content">
+                <p>• Performed data cleaning & preprocessing.</p>
+                <p>• Created visualizations highlighting performance & growth trends.</p>
+                <p><strong>Tech:</strong> Python, Pandas, Matplotlib, Seaborn</p>
+            </div>
+        </div>
+
+        <!-- Weather Fitness Planner -->
+        <div class="card" onclick="toggleCard(this)">
+            <h3>Weather-Based Fitness Planner</h3>
+            <div class="card-content">
+                <p>• Designed Fitness Comfort Index (FCI) using weather parameters.</p>
+                <p>• Generated heatmaps & trend charts to recommend activities.</p>
+                <p><strong>Tech:</strong> Python, Pandas, NumPy, Matplotlib, Seaborn</p>
+            </div>
+        </div>
+
+        <!-- Library Management -->
+        <div class="card" onclick="toggleCard(this)">
+            <h3>Library Management System</h3>
+            <div class="card-content">
+                <p>• Java-based console application using OOP principles.</p>
+                <p>• Implemented authentication, book management & balance tracking.</p>
+                <p><strong>Tech:</strong> Java, OOP, Collections</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>+91 8853379069</h2>
+    <p>Location: Lucknow, India</p>
+    <p>Email: kotishtrivedi@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Kotish Trivedi | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
